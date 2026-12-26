@@ -96,6 +96,9 @@ Configuration drift between development, staging, and production frequently caus
 
 ## 7. Screenshots / Demonstration
 *Add screenshots of the dashboard (`http://localhost:5173`), drift comparison results, and saved reports table inside a `screenshots/` folder and link them here.*
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/9479266a-8851-45fd-b168-4a0bec905c53" />
+
+
 
 ## 8. AI Development Experience (Code0 VS Code Extension)
 I used the **Code0 VS Code Extension** (`frigga.code0`) following its structured workflow (`understand -> plan -> approve -> build -> verify`). Requiring plan approval before edits kept changes focused and easy to review.
