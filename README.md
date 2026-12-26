@@ -95,8 +95,10 @@ Configuration drift between development, staging, and production frequently caus
       npm --prefix frontend run lint
 
 ## 7. Screenshots / Demonstration
-*Add screenshots of the dashboard (`http://localhost:5173`), drift comparison results, and saved reports table inside a `screenshots/` folder and link them here.*
-<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/9479266a-8851-45fd-b168-4a0bec905c53" />
+<img width="960" height="504" alt="image" src="https://github.com/user-attachments/assets/f2ca47cf-ebf2-4140-94c7-06b4e2879f4f" />
+<img width="960" height="504" alt="Screenshot 2026-12-26 213740" src="https://github.com/user-attachments/assets/3df1eccb-d5eb-467a-b624-9a1df547afb4" />
+
+
 
 
 
